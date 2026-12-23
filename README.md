@@ -32,5 +32,6 @@ Java 后端开发工程师（AI 应用方向），专注于 **Java 高并发微�
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
 | **[lexguard-ai](https://github.com/EvolveHong/lexguard-ai)** | 四微服务 AI 编排与法律垂直 RAG 开源架构演练（Spring AI + 无状态 MCP 网关 + 异步多级解析/父子切片 + 混合精排 + Redis Streams 解耦 + 防幻觉核验） | `Java 21` `Spring AI` `ES` `Neo4j` `Redis` `Vue 3` |
+| **[LightSay](https://github.com/EvolveHong/LightSay)** | 极轻量原生 Windows 全局 AI 语音输入 | `csharp` `win32` |
 | **[learntrace-alert](https://github.com/EvolveHong/learntrace-alert)** | 分布式监控采集与防告警风暴引擎实践 | `Java` `Spring Boot` `Redis` |
 | **[hong-blog](https://github.com/EvolveHong/hong-blog)** | 个人技术博客与工程架构沉淀站点（[evolvehong.cn](https://www.evolvehong.cn)） | `JavaScript` `Web` |
